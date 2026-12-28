@@ -114,7 +114,7 @@ Open the local URL printed in the terminal. Press `Ctrl+C` to stop the server.
 <details>
 <summary><strong>FastAPI website or quick demo</strong></summary>
 
-Start each option from the repository root with the virtual environment active. If you’re inside `website/`, run `cd ..` first.
+Start option from the repository root with the virtual environment active. If you’re inside `website/`, run `cd ..` first.
 
 **FastAPI website**
 
